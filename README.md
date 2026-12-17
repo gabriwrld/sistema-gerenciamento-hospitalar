@@ -32,7 +32,7 @@ sistema-gerenciamento-hospitalar/
 ├── README.md
 ├── LICENSE
 ├── .gitignore
-└── imagens/
+
 ```
 
 ## Pré-requisitos
