@@ -1,30 +1,24 @@
+Vou reescrever o README com um tom mais natural, mantendo todo o conteúdo técnico.
+
 # Sistema de Gerenciamento Hospitalar
 
-Sistema de gerenciamento hospitalar desenvolvido com Python e PostgreSQL, como projeto acadêmico de Engenharia de Computação.
+Projeto acadêmico de Engenharia de Computação, feito em Python com PostgreSQL. A interface gráfica se conecta ao banco relacional e deixa o usuário gerenciar as informações do hospital, rodar consultas e fazer alterações sem sair da aplicação.
 
-A aplicação integra uma interface gráfica em Python a um banco de dados relacional PostgreSQL, permitindo o gerenciamento de informações hospitalares e a execução de consultas e operações no banco.
+## Tecnologias
 
-## Tecnologias utilizadas
+* Python
+* PostgreSQL
+* SQL
+* Tkinter, para a interface
+* Psycopg2, para a conexão com o banco
 
-- Python
-- PostgreSQL
-- SQL
-- Tkinter
-- Psycopg2
+## O que o sistema faz
 
-## Funcionalidades
-
-- Interface gráfica para interação com o sistema.
-- Gerenciamento de informações hospitalares.
-- Consultas ao banco de dados.
-- Operações de inserção, atualização e consulta de registros.
-- Visualização de relatórios.
-- Utilização de views, funções, procedimentos armazenados e triggers.
-- Controle de permissões por perfil de usuário.
+Pela interface dá para inserir, atualizar e consultar registros, além de abrir relatórios. No banco, o projeto usa views, funções, procedimentos armazenados e triggers. Cada perfil de usuário tem as suas permissões.
 
 ## Estrutura do projeto
 
-```text
+```
 sistema-gerenciamento-hospitalar/
 ├── HOSPITALFINAL.sql
 ├── hospital_app.py
@@ -32,57 +26,52 @@ sistema-gerenciamento-hospitalar/
 ├── README.md
 ├── LICENSE
 ├── .gitignore
-
+└── imagens/
 ```
 
 ## Pré-requisitos
 
-- Python 3
-- PostgreSQL
-- Pip
-- Tkinter
+Python 3, PostgreSQL, pip e Tkinter.
 
 ## Instalação
 
 Clone o repositório:
 
-```bash
+```
 git clone https://github.com/SEU-USUARIO/sistema-gerenciamento-hospitalar.git
 ```
 
 Entre na pasta:
 
-```bash
+```
 cd sistema-gerenciamento-hospitalar
 ```
 
 Instale as dependências:
 
-```bash
+```
 pip install -r requirements.txt
 ```
 
 ## Configuração do banco de dados
 
 1. Instale e inicie o PostgreSQL.
-2. Crie o banco de dados chamado `hospital`.
-3. Execute o script `HOSPITALFINAL.sql` no PostgreSQL.
-4. Configure os dados de conexão conforme as definições da aplicação.
+2. Crie um banco chamado `hospital`.
+3. Rode o script `HOSPITALFINAL.sql` nesse banco.
+4. Ajuste os dados de conexão da aplicação para o seu ambiente.
 
 ## Execução
 
-Após configurar o banco de dados e instalar as dependências, execute:
+Com o banco pronto e as dependências instaladas, rode:
 
-```bash
+```
 python3 hospital_app.py
 ```
 
-## Interface do sistema
+## Interface
 
-As capturas de tela da aplicação serão disponibilizadas na pasta `imagens/`.
+As capturas de tela vão ficar na pasta `imagens/`.
 
 ## Autoria
 
-Projeto acadêmico desenvolvido no curso de Engenharia de Computação.
-
-**Gabriela Bezerra**
+Projeto acadêmico do curso de Engenharia de Computação, desenvolvido por Gabriela Bezerra.
