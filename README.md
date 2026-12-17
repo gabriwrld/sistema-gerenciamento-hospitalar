@@ -1,4 +1,4 @@
-Vou reescrever o README com um tom mais natural, mantendo todo o conteúdo técnico.
+
 
 # Sistema de Gerenciamento Hospitalar
 
@@ -68,9 +68,6 @@ Com o banco pronto e as dependências instaladas, rode:
 python3 hospital_app.py
 ```
 
-## Interface
-
-As capturas de tela vão ficar na pasta `imagens/`.
 
 ## Autoria
 
