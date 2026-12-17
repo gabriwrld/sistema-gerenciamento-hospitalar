@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Arquivos de configuração
+.env
+
+# Logs
+*.log
+
+# Arquivos temporários
+*.tmp
+*~
+.DS_Store
